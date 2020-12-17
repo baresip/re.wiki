@@ -1,6 +1,8 @@
+```
 ABI_CUR   := 0
 ABI_REV   := 0
 ABI_AGE   := 0
+```
 
 Here are a set of rules to help you update your library version information:
 
