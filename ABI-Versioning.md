@@ -1,3 +1,4 @@
+https://github.com/baresip/re/blob/master/Makefile
 ```
 ABI_CUR   := 0
 ABI_REV   := 0
