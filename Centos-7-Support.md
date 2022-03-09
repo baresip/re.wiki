@@ -1,4 +1,4 @@
-We are moving forward to use more C11 features (like atomic). The default gcc on centos 7 is 4.8 does not support C11.
+We are moving forward to use more C11 features (like atomic). The default gcc on centos 7 is 4.8 and does not support all C11 features.
 Options:
 
 - Using clang (`make CC=clang`)
