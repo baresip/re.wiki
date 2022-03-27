@@ -2,8 +2,8 @@
 ### Win32 (Winsock2.h)
 | Function    | Error          | Return Type |
 | ----------- | -------------- | ---------- |
-| [socket()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-socket)| INVALID_SOCKET | SOCKET |
-| [getsockname()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-getsockname) | SOCKET_ERROR | int |
+| [socket()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-socket)| INVALID_SOCKET -> WSAGetLastError() | SOCKET |
+| [getsockname()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-getsockname) | SOCKET_ERROR -> WSAGetLastError() | int |
 
 ```c
 #define SOCKET_ERROR   (-1)
@@ -13,5 +13,5 @@
 ### Linux/Unix
 | Function    | Error          | Return Type |
 | ----------- | -------------- | ---------- |
-| [socket()](https://man7.org/linux/man-pages/man2/socket.2.html)| -1 | int |
-| [getsockname()](https://man7.org/linux/man-pages/man2/getsockname.2.html) | -1 | int |
+| [socket()](https://man7.org/linux/man-pages/man2/socket.2.html)| -1 -> errno | int |
+| [getsockname()](https://man7.org/linux/man-pages/man2/getsockname.2.html) | -1 -> errno | int |
