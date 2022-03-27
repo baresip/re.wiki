@@ -6,6 +6,12 @@
 | [getsockname()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-getsockname) | SOCKET_ERROR -> WSAGetLastError() | int |
 
 ```c
+#if defined(_WIN64)
+typedef unsigned __int64 UINT_PTR;
+#else 
+typedef unsigned int UINT_PTR;
+#endif 
+typedef UINT_PTR	SOCKET;
 #define SOCKET_ERROR   (-1)
 #define INVALID_SOCKET (SOCKET)(~0)
 ```
