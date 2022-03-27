@@ -1,7 +1,7 @@
 
 ### Win32 (Winsock2.h)
-| Function    | Error          | Return Type |
-| ----------- | -------------- | ---------- |
+| Function    | Error -> Lookup | Return Type |
+| ----------- | --------------- | ---------- |
 | [socket()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-socket)| INVALID_SOCKET -> WSAGetLastError() | SOCKET |
 | [getsockname()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-getsockname) | SOCKET_ERROR -> WSAGetLastError() | int |
 
@@ -11,7 +11,7 @@
 ```
 
 ### Linux/Unix
-| Function    | Error          | Return Type |
-| ----------- | -------------- | ---------- |
+| Function    | Error -> Lookup | Return Type |
+| ----------- | --------------- | ---------- |
 | [socket()](https://man7.org/linux/man-pages/man2/socket.2.html)| -1 -> errno | int |
 | [getsockname()](https://man7.org/linux/man-pages/man2/getsockname.2.html) | -1 -> errno | int |
