@@ -5,6 +5,8 @@
 | [socket()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-socket)| INVALID_SOCKET -> WSAGetLastError() | SOCKET |
 | [getsockname()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-getsockname) | SOCKET_ERROR -> WSAGetLastError() | int |
 
+
+/usr/x86_64-w64-mingw32/include/psdk_inc/_socket_types.h
 ```c
 #if defined(_WIN64)
 typedef unsigned __int64 UINT_PTR;
