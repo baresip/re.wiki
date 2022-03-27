@@ -2,7 +2,7 @@
 ### Win32 (Winsock2.h)
 | Function    | Error -> Lookup | Return Type |
 | ----------- | --------------- | ---------- |
-| [socket()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-socket)| INVALID_SOCKET -> WSAGetLastError() | SOCKET/size_t |
+| [socket()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-socket)| INVALID_SOCKET -> WSAGetLastError() | SOCKET (size_t) |
 | [getsockname()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-getsockname) | SOCKET_ERROR -> WSAGetLastError() | int |
 
 
