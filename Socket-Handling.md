@@ -1,6 +1,6 @@
 
-## Return Error
-
-| Function    | WIN32          | Linux/Unix |
+### Win32 (Winsock2.h)
+| Function    | Error          | Return Type |
 | ----------- | -------------- | ---------- |
-| socket()    | INVALID_SOCKET | -1         |
+| [socket()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-socket)| INVALID_SOCKET | SOCKET |
+| [getsockname()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-getsockname) | SOCKET_ERROR | int |
