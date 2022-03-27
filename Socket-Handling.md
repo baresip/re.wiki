@@ -9,3 +9,9 @@
 #define SOCKET_ERROR   (-1)
 #define INVALID_SOCKET (SOCKET)(~0)
 ```
+
+### Linux/Unix
+| Function    | Error          | Return Type |
+| ----------- | -------------- | ---------- |
+| [socket()](https://man7.org/linux/man-pages/man2/socket.2.html)| -1 | int |
+| [getsockname()](https://man7.org/linux/man-pages/man2/getsockname.2.html) | -1 | int |
