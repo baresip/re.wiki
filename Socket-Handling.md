@@ -24,3 +24,4 @@ typedef UINT_PTR	SOCKET;
 | ----------- | --------------- | ---------- |
 | [socket()](https://man7.org/linux/man-pages/man2/socket.2.html)| -1 -> errno | int |
 | [getsockname()](https://man7.org/linux/man-pages/man2/getsockname.2.html) | -1 -> errno | int |
+| [connect()](https://man7.org/linux/man-pages/man2/connect.2.html) | -1 -> errno | int |
