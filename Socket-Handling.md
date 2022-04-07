@@ -3,6 +3,7 @@
 | Function    | Error -> Lookup | Return Type |
 | ----------- | --------------- | ---------- |
 | [socket()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-socket)| INVALID_SOCKET -> WSAGetLastError() | SOCKET (size_t) |
+| [accept()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-accept)| INVALID_SOCKET -> WSAGetLastError() | SOCKET (size_t) |
 | [getsockname()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-getsockname) | SOCKET_ERROR (-1) -> WSAGetLastError() | int |
 | [connect()](https://docs.microsoft.com/en-us/windows/win32/api/winsock2/nf-winsock2-connect) | SOCKET_ERROR (-1) -> WSAGetLastError() | int |
 
