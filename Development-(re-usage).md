@@ -24,3 +24,23 @@ You can `#undef` conflicting definitions before libre header include:
 #undef LIST_FOREACH
 #include <re.h>
 ```
+
+## Multithreading
+
+By default `re_main()` is single threaded. You register multiple worker threads with `re_thread_init()` like so:
+
+```c
+static int thread_handler(void *arg)
+{
+  re_thread_init();
+  /* register network/tmr callbacks */      
+  err = re_main(NULL); /* Start new worker eventloop */
+  re_thread_close();
+}
+
+...
+thr_t tid;
+thrd_create(&tid, thread_handler, NULL);
+...
+```
+See retest [remain.c](https://github.com/baresip/retest/blob/main/src/remain.c#L49) for a complete example.
