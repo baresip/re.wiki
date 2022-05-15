@@ -27,7 +27,7 @@ You can `#undef` conflicting definitions before libre header include:
 
 ## Multithreading
 
-By default `re_main()` is single threaded. You register multiple worker threads with `re_thread_init()` like so:
+By default `re_main()` is single threaded. You can register multiple worker threads with `re_thread_init()` like so:
 
 ```c
 static int thread_handler(void *arg)
