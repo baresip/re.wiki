@@ -15,4 +15,5 @@
 
 ### Release
 - [ ] Merge all Release PRs
-- [ ] Publish draft Release now (maybe `Auto-generate Release notes` is needed to update)
+- [ ] Publish draft Release now 
+  - Maybe `Auto-generate Release notes` is needed to update (delete last notes first)
