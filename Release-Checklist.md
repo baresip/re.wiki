@@ -14,6 +14,8 @@
 - [ ] All tests green? [re/rem/retest/baresip]
 
 ### Release
-- [ ] Merge all Release PRs
-- [ ] Publish draft Release now 
-  - Maybe `Auto-generate Release notes` is needed to update (delete last notes first)
+- [ ] Merge and publish draft releases in this order (Maybe `Auto-generate Release notes` is needed to update (delete last notes first))
+  - libre
+  - librem
+  - retest
+  - baresip
