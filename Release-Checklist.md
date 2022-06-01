@@ -1,16 +1,16 @@
 ### Create/Prepare PRs for new Release (re/rem/retest/baresip)
 - [ ] Bump version
-  - [ ] `CMakefile`
-  - [ ] `Makefile`
-  - [ ] `debian/changelog`
+  - `CMakefile`
+  - `Makefile`
+  - `debian/changelog`
 - [ ] Update `CHANGELOG.md`
   - Click `Draft a new release` on Release page
   - Fill a new release tag version and title (like v2.4.0)
   - Press `Auto-generate Release notes` 
   - **Save as draft** (don't publish yet)
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
-  - [ ] `CMakefile` (Bump PROJECT_SOVERSION)
-  - [ ] `Makefile` (Bump ABI_MAJOR)
+  - `CMakefile` (Bump PROJECT_SOVERSION)
+  - `Makefile` (Bump ABI_MAJOR)
 - [ ] All tests green? [re/rem/retest/baresip]
 
 ### Release
