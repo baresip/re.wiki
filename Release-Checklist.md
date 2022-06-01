@@ -3,7 +3,7 @@
   - [ ] `CMakefile`
   - [ ] `Makefile`
   - [ ] `debian/changelog`
-- [ ] Update `CHANGELOG.md` (use https://github.com/baresip/re/releases/new and Auto-generate Release notes - do not save now)
+- [ ] Update `CHANGELOG.md` (use `Draft a new release`, fill a dummy release tag version and `Auto-generate Release notes` - don't save!)
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
   - [ ] `CMakefile` (Bump PROJECT_SOVERSION)
   - [ ] `Makefile` (Bump ABI_MAJOR)
@@ -11,4 +11,4 @@
 
 ### Release
 - [ ] Merge all Release PRs
-- [ ] Create new Release Tag -> https://github.com/baresip/re/releases/new and finally Auto-generate Release notes
+- [ ] Create new Release Tags -> `Draft a new release` and finally Auto-generate Release notes and save
