@@ -1,5 +1,5 @@
 **Release Checklist**
-- [ ]Create a PR for new Release
+- [ ] Create a PR for new Release
 - [ ] Bump version
   - [ ] CMakefile
   - [ ] makefile
