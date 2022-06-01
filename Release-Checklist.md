@@ -3,11 +3,14 @@
   - [ ] `CMakefile`
   - [ ] `Makefile`
   - [ ] `debian/changelog`
-- [ ] Update `CHANGELOG.md` (use `Draft a new release`, fill a dummy release tag and `Auto-generate Release notes` - **don't save!**)
+- [ ] Update `CHANGELOG.md`
+  - Click `Draft a new release` on Release page
+  - Fill a dummy release tag
+  - Press `Auto-generate Release notes` - **don't save now!**
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
   - [ ] `CMakefile` (Bump PROJECT_SOVERSION)
   - [ ] `Makefile` (Bump ABI_MAJOR)
-- [ ] All tests green? [re/retest/rem/baresip]
+- [ ] All tests green? [re/rem/retest/baresip]
 
 ### Release
 - [ ] Merge all Release PRs
