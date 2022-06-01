@@ -43,4 +43,7 @@ thr_t tid;
 thrd_create(&tid, thread_handler, NULL);
 ...
 ```
+
+Keep in mind the new worker eventloop only handles file descriptors which are registered by the same thread (fd_listen). You can use fd_close and fd_listen to detach/attach file descriptors from another thread (e.g. main thread). For example udp has already some nice helpers for this "udp_thread_attach/udp_thread_detach".
+
 See retest [remain.c](https://github.com/baresip/retest/blob/main/src/remain.c#L49) for a complete example.
