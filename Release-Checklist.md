@@ -17,7 +17,7 @@
 - [ ] Merge PRs in this order
   - libre
   - librem
-  - retest
+  - retest (needs only a version tag - no PR)
   - baresip
 - [ ] Publish draft Releases (follow the same order)
   - Maybe `Auto-generate Release notes` is needed to update (delete last notes first)
