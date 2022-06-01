@@ -2,7 +2,7 @@
 - [ ] Create a PR for new Release
 - [ ] Bump version
   - [ ] CMakefile
-  - [ ] makefile
+  - [ ] Makefile
   - [ ] debian/changelog
 - [ ] Update changelog (use https://github.com/baresip/re/releases/new and Auto-generate Release notes - do not save now)
 - [ ] Check ABI compatibility (Bump ABI_VER/SOVERSION if necessary)
