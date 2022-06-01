@@ -5,8 +5,9 @@
   - [ ] `debian/changelog`
 - [ ] Update `CHANGELOG.md`
   - Click `Draft a new release` on Release page
-  - Fill a dummy release tag
-  - Press `Auto-generate Release notes` - **don't save now!**
+  - Fill a new release tag version and title (like v2.4.0)
+  - Press `Auto-generate Release notes` 
+  - **Save as draft** (don't publish yet)
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
   - [ ] `CMakefile` (Bump PROJECT_SOVERSION)
   - [ ] `Makefile` (Bump ABI_MAJOR)
@@ -14,4 +15,4 @@
 
 ### Release
 - [ ] Merge all Release PRs
-- [ ] Create new Release Tags -> `Draft a new release` and finally Auto-generate Release notes and save
+- [ ] Publish draft Release now
