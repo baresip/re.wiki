@@ -1,10 +1,10 @@
 **Release Checklist**
-- Create a PR for new Release
+- [ ]Create a PR for new Release
 - [ ] Bump version
   - [ ] CMakefile
   - [ ] makefile
   - [ ] debian/changelog
-- Update changelog (use https://github.com/baresip/re/releases/new and Auto-generate Release notes - do not save now)
+- [ ] Update changelog (use https://github.com/baresip/re/releases/new and Auto-generate Release notes - do not save now)
 - [ ] Check ABI compatibility (Bump ABI_VER/SOVERSION)
 - [ ] All tests green? [re/retest/rem/baresip]
 - [ ] Merge Release PR
