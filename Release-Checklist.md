@@ -1,4 +1,4 @@
-### Create/Prepare PRs for new Release (re/rem/retest/baresip)
+### Create/Prepare PRs for new Release (re/rem/baresip)
 - [ ] Bump version
   - `CMakefile`
   - `Makefile`
