@@ -50,5 +50,5 @@ See retest [remain.c](https://github.com/baresip/retest/blob/main/src/remain.c#L
 
 ### Thread-safety for non-re threads
 
-If you need to call functions from another thread than the libre main thread you can use `re_thread_leave` and `re_thread_enter`.
+If you need to call functions from another thread (non-re thread) you can use `re_thread_leave` and `re_thread_enter`.
 For details see: https://github.com/baresip/baresip/wiki/Using-baresip-as-a-library#examples-using-re-lock
