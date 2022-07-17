@@ -22,3 +22,4 @@
   - baresip
 - [ ] Publish draft Releases (follow the same order)
   - Maybe `Auto-generate Release notes` is needed to update (delete last notes first)
+- Merge main branch to stable -> https://github.com/baresip/re/compare/stable...main?expand=1
