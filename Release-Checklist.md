@@ -3,6 +3,7 @@
   - `CMakefile`
   - `Makefile`
   - `debian/changelog`
+  - `include/baresip.h` (baresip only)
 - [ ] Update `CHANGELOG.md`
   - Click `Draft a new release` on Release page
   - Fill a new release tag version and title (like v2.4.0)
