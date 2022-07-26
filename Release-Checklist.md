@@ -1,5 +1,5 @@
 ### Create/Prepare PRs for new Release (re/rem/baresip)
-- Merge main branch to stable
+- [ ] Merge main branch to stable
   - re - https://github.com/baresip/re/compare/stable...main?expand=1
   - rem - https://github.com/baresip/rem/compare/stable...main?expand=1
   - retest - https://github.com/baresip/retest/compare/stable...main?expand=1
