@@ -1,4 +1,9 @@
 ### Create/Prepare PRs for new Release (re/rem/baresip)
+- Merge main branch to stable
+  - re - https://github.com/baresip/re/compare/stable...main?expand=1
+  - rem - https://github.com/baresip/rem/compare/stable...main?expand=1
+  - retest - https://github.com/baresip/retest/compare/stable...main?expand=1
+  - baresip - https://github.com/baresip/baresip/compare/stable...main?expand=1
 - [ ] Bump version
   - `CMakefile`
   - `Makefile`
@@ -22,4 +27,3 @@
   - baresip
 - [ ] Publish draft Releases (follow the same order)
   - Maybe `Auto-generate Release notes` is needed to update (delete last notes first)
-- Merge main branch to stable -> https://github.com/baresip/re/compare/stable...main?expand=1
