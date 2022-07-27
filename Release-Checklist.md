@@ -4,11 +4,6 @@
   - rem - https://github.com/baresip/rem/compare/stable...main?expand=1
   - retest - https://github.com/baresip/retest/compare/stable...main?expand=1
   - baresip - https://github.com/baresip/baresip/compare/stable...main?expand=1
-- [ ] Bump version
-  - `CMakefile`
-  - `Makefile`
-  - `debian/changelog`
-  - `include/baresip.h` (baresip only)
 - [ ] Update `CHANGELOG.md`
   - Click `Draft a new release` on Release page
   - Fill a new release tag version and title (like v2.4.0)
@@ -27,3 +22,10 @@
   - baresip
 - [ ] Publish draft Releases (follow the same order)
   - Maybe `Auto-generate Release notes` is needed to update (delete last notes first)
+
+### After Release
+- [ ] Bump main version
+  - `CMakefile`
+  - `Makefile`
+  - `debian/changelog`
+  - `include/baresip.h` (baresip only)
