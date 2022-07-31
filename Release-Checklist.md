@@ -4,11 +4,12 @@
   - rem - https://github.com/baresip/rem/compare/stable...main?expand=1
   - retest - https://github.com/baresip/retest/compare/stable...main?expand=1
   - baresip - https://github.com/baresip/baresip/compare/stable...main?expand=1
-- [ ] Update `CHANGELOG.md`
+- [ ] Update `CHANGELOG.md` and 
   - Click `Draft a new release` on Release page
   - Fill a new release tag version and title (like v2.4.0)
   - Press `Auto-generate Release notes` 
   - **Save as draft** (don't publish yet)
+- [ ] Update `debian/changelog`
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
   - `CMakefile` (Bump PROJECT_SOVERSION)
   - `Makefile` (Bump ABI_MAJOR)
@@ -27,5 +28,4 @@
 - [ ] Bump main branch versions
   - `CMakefile`
   - `Makefile`
-  - `debian/changelog`
   - `include/baresip.h` (baresip only)
