@@ -24,7 +24,7 @@
   - Maybe `Auto-generate Release notes` is needed to update (delete last notes first)
 
 ### After Release
-- [ ] Bump main version
+- [ ] Bump main branch versions
   - `CMakefile`
   - `Makefile`
   - `debian/changelog`
