@@ -1,9 +1,4 @@
 ### Create/Prepare PRs for new Release (re/rem/baresip)
-- [ ] Merge main branches to stable
-  - re - https://github.com/baresip/re/compare/stable...main?expand=1
-  - rem - https://github.com/baresip/rem/compare/stable...main?expand=1
-  - retest - https://github.com/baresip/retest/compare/stable...main?expand=1
-  - baresip - https://github.com/baresip/baresip/compare/stable...main?expand=1
 - [ ] Update `CHANGELOG.md` and 
   - Click `Draft a new release` on Release page
   - Fill a new release tag version and title (like v2.4.0)
@@ -13,6 +8,11 @@
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
   - `CMakefile` (Bump PROJECT_SOVERSION)
   - `Makefile` (Bump ABI_MAJOR)
+- [ ] Merge main branches to stable
+  - re - https://github.com/baresip/re/compare/stable...main?expand=1
+  - rem - https://github.com/baresip/rem/compare/stable...main?expand=1
+  - retest - https://github.com/baresip/retest/compare/stable...main?expand=1
+  - baresip - https://github.com/baresip/baresip/compare/stable...main?expand=1
 - [ ] All tests green? [re/rem/retest/baresip]
 
 ### Release
