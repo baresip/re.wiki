@@ -27,6 +27,63 @@ You can `#undef` conflicting definitions before libre header include:
 
 ## Multithreading
 
+### Async Workers
+
+Usage:
+
+```c
+re_thread_async(blocking_work, callback, data);
+```
+
+Example:
+
+```c
+#include <re.h>
+
+enum { JOBS = 100 };
+
+static int cnt = 0;
+
+
+static int work(void *arg)
+{
+	(void)arg;
+	
+	sys_msleep(10);
+	
+	return 0;
+}
+
+
+static void callback(int err, void *arg)
+{
+	(void)arg;
+	(void)err;
+
+	if (++cnt >= JOBS)
+		re_cancel();
+}
+
+
+int main(void)
+{
+	libre_init();
+	re_thread_async_init(16);
+
+	for (int i = 0; i < JOBS; i++) {
+		re_thread_async(work, callback, NULL);
+	}
+
+	re_main(NULL);
+
+	re_thread_async_close();
+	libre_close();
+}
+```
+
+
+### Multiple worker eventloops
+
 By default `re_main()` is single threaded. You can register multiple worker threads with `re_thread_init()` like so:
 
 ```c
