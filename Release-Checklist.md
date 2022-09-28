@@ -3,7 +3,7 @@
   - Click `Draft a new release` on Release page
   - Fill a new release tag version and title (like v2.4.0)
   - Press `Auto-generate Release notes` 
-  - **Save as draft** (don't publish yet)
+  - **Save as draft** (don't publish yet) and copy release notes
 - [ ] Update `debian/changelog`
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
   - `CMakefile` (Bump PROJECT_SOVERSION)
