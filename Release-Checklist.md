@@ -25,7 +25,7 @@
   - rem - https://github.com/baresip/rem/compare/stable...main?expand=1
   - retest - https://github.com/baresip/retest/compare/stable...main?expand=1
   - baresip - https://github.com/baresip/baresip/compare/stable...main?expand=1
-- [ ] Bump main branch versions
+- [ ] Bump main branch versions with PRE Release identifier `-dev`
   - `CMakefile`
   - `Makefile`
   - `include/baresip.h` (baresip only)
