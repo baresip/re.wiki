@@ -8,6 +8,9 @@
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
   - `CMakefile` (Bump PROJECT_SOVERSION)
   - `Makefile` (Bump ABI_MAJOR)
+- [ ] Comment out PRE Release identifier `-dev`
+  - `CMakefile`
+  - `Makefile`
 - [ ] All tests green? [re/rem/retest/baresip]
 
 ### Release
