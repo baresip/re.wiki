@@ -6,6 +6,11 @@
   - **Save as draft** (don't publish yet)
   - Copy release notes to `CHANGELOG.md`
 - [ ] Update `debian/changelog`
+- [ ] Check/Inc version numbers
+  - `CMakefile`
+  - `Makefile`
+  - baresip: invoke `make version`
+  - `mk/Doxyfile`
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
   - `CMakefile` (Bump PROJECT_SOVERSION)
   - `Makefile` (Bump ABI_MAJOR)
