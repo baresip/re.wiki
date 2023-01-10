@@ -8,15 +8,12 @@
 - [ ] Update `debian/changelog`
 - [ ] Check/Inc version numbers
   - `CMakefile`
-  - `Makefile`
-  - baresip: invoke `make version`
+  - `include/baresip.h`
   - `mk/Doxyfile`
 - [ ] Check ABI compatibility (only `re` and `rem` for now)
   - `CMakefile` (Bump PROJECT_SOVERSION)
-  - `Makefile` (Bump ABI_MAJOR)
 - [ ] Comment out PRE Release identifier `-dev`
   - `CMakefile`
-  - `Makefile`
 - [ ] All tests green? [re/rem/retest/baresip]
 
 ### Release
@@ -31,5 +28,4 @@
 ### After Release
 - [ ] Bump main branch versions with PRE Release identifier `-dev`
   - `CMakefile`
-  - `Makefile`
   - `include/baresip.h` (baresip only)
