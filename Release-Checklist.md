@@ -14,7 +14,7 @@
   - `CMakefile` (Bump PROJECT_SOVERSION)
 - [ ] Comment out PRE Release identifier `-dev`
   - `CMakefile`
-- [ ] All tests green? [re/baresip]
+- [ ] All tests green? [re, baresip]
 
 ### Release
 - [ ] Merge PRs in this order
