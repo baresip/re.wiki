@@ -10,7 +10,7 @@
   - `CMakefile`
   - `include/baresip.h`
   - `mk/Doxyfile`
-- [ ] Check ABI compatibility (only `re` and `rem` for now)
+- [ ] Check ABI compatibility
   - `CMakefile` (Bump PROJECT_SOVERSION)
 - [ ] Comment out PRE Release identifier `-dev`
   - `CMakefile`
@@ -19,8 +19,6 @@
 ### Release
 - [ ] Merge PRs in this order
   - libre
-  - librem
-  - retest (needs only a version tag - no PR)
   - baresip
 - [ ] Publish draft Releases (follow the same order)
   - Maybe `Auto-generate Release notes` is needed to update (delete last notes first)
