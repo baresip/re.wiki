@@ -27,3 +27,13 @@
 - [ ] Bump main branch versions with PRE Release identifier `-dev`
   - `CMakefile`
   - `include/baresip.h` (baresip only)
+
+
+### Release schedule
+
+- 3.1.0 27. April (Sebastian)
+- 3.2.0 31. May (Christian)
+- 3.3.0 5. July (Alfred)
+- 3.4.0 9. Aug (Sebastian)
+
+
