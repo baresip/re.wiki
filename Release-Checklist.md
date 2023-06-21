@@ -31,9 +31,9 @@
 
 ### Release schedule
 
-- 3.1.0 27. April (Sebastian)
-- 3.2.0 31. May (Christian)
-- 3.3.0 5. July (Alfred)
-- 3.4.0 9. Aug (Sebastian)
+- 3.3.0 5. July (@alfredh)
+- 3.4.0 9. Aug (@sreimers)
+- 3.5.0 13. Sep (@cspiel)
+- 3.6.0 18. Oct (@alfredh)
 
 
