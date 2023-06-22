@@ -112,7 +112,7 @@ $j_n$   | `jitter`
 $D$     | `buftime`
 $l_n$   | `avbuftime`
 $D_b$   | `bufmin`
-*D_t$   | `bufmax`
+$D_t$   | `bufmax`
 $D_p$   | `ptime`
 
 
