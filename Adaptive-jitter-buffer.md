@@ -8,6 +8,6 @@ condition improves.
 ## Computing the jitter
 
 The jitter $j$ is computed as consecutive mean absolute deviation (MAD) of the
-time period buffered in `aubuf` $D_t$. It can be computed iteratively by
+time period $D$ buffered in `aubuf`. It can be computed iteratively by
  
 $j_n = j_{n-1} + (|D - \overline{D}| - j_{n-1}$
