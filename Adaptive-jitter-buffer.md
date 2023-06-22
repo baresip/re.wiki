@@ -7,8 +7,8 @@ condition improves.
 
 ## Computing the jitter
 
-The jitter $j$ is computed as moving mean absolute deviation (MAD) of the
-time period buffered in `aubuf` $D$. It can be computed iteratively by
+The jitter $j$ is the moving mean absolute deviation (MAD) of the
+time period buffered in `aubuf` $D$. It is estimated by the iterative formula
  
 $j_n = j_{n-1} + (|D - \overline{D}| - j_{n-1})\kappa$
 
