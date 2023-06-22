@@ -72,7 +72,7 @@ $D_b = max(m . l_n, D_p \frac{2}{3})$
 
 $D_t = max(M . l_n, D_b + D_p)$
 
-where $ 1 < m < M $.
+where $1 < m < M$.
 
 Finally we have everything for deciding Low and High situations. That is if
 $l_n$ moves out of the boundaries
