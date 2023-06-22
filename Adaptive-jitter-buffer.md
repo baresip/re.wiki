@@ -10,4 +10,4 @@ condition improves.
 The jitter $j$ is computed as consecutive mean absolute deviation (MAD) of the
 time period $D$ buffered in `aubuf`. It can be computed iteratively by
  
-$j_n = j_{n-1} + (|D - \overline{D}| - j_{n-1}$
+$j_n = j_{n-1} + (|D - \overline{D}| - j_{n-1}$)*\kappa
