@@ -68,7 +68,8 @@ During each iteration (each `aubuf_write_frame()`) the jitter and the latency
 are computed. Additionally we compute the bottom boundary $D_b$ and
 the top boundary $D_t$ with
 
-$D_b = max(m l_n, D_p \frac{2}{3})$\n
+$D_b = max(m l_n, D_p \frac{2}{3})$
+
 $D_t = max(M l_n, D_p \frac{1}{3})$
 
 where $ 1 < m < M $.
@@ -86,7 +87,10 @@ If we detect a Low/High situation we increase/reduce the number of packets. Now
 we immediately increment/decrement the smoothed latency $l_n$ by $D_p$. Thus
 early adjustment for a Low situation is
 
-$l_{n+1} = l_n + D_p$ and for a High situation
+$l_{n+1} = l_n + D_p$
+
+ and for a High situation
+
 $l_{n+1} = l_n - D_p$.
 
 This avoids multiple Low/High detections in a row.
