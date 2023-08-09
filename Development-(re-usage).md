@@ -109,3 +109,20 @@ See retest [remain.c](https://github.com/baresip/retest/blob/main/src/remain.c#L
 
 If you need to call functions from another thread you can use `re_thread_leave` and `re_thread_enter`. This works only for the first re main thread and not for other re worker threads.
 For details see: https://github.com/baresip/baresip/wiki/Using-baresip-as-a-library#examples-using-re-lock
+
+
+### re_assert helper handling
+
+`cmake -B build -DCMAKE_BUILD_TYPE=Debug`
+```c
+int err;
+re_assert(err = myfunc()); /* myfunc() is executed and assert() calls abort() if expr is false */
+re_assert_se(err = myfunc()); /* myfunc() is executed and assert() calls abort() if expr is false  */
+```
+
+`cmake -B build -DCMAKE_BUILD_TYPE=Release`
+```c
+int err;
+re_assert(err = myfunc()); /* myfunc() and assert() are not executed in release builds */
+re_assert_se(err = myfunc()); /* myfunc() is executed in release build (keeps side effect) but assert() is not called */
+```
