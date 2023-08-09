@@ -111,7 +111,7 @@ If you need to call functions from another thread you can use `re_thread_leave` 
 For details see: https://github.com/baresip/baresip/wiki/Using-baresip-as-a-library#examples-using-re-lock
 
 
-### re_assert helper handling
+## Assert (re_assert helper) handling
 
 `cmake -B build -DCMAKE_BUILD_TYPE=Debug`
 ```c
