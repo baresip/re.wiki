@@ -31,7 +31,7 @@
 
 ### Release schedule
 
-- v3.5.0 13. Sep (@sreimers)
+- ~v3.5.0 13. Sep (@sreimers)~
 - v3.6.0 18. Oct (@alfredh)
 - v3.7.0 22. Nov (@cspiel)
 
