@@ -1,4 +1,4 @@
-### Create/Prepare PRs for new Release (re/rem/baresip)
+### Create/Prepare PRs for new Release (re/baresip)
 - [ ] Update `CHANGELOG.md`
   - Click `Draft a new release` on Release page
   - Fill a new release tag version and title (like v2.4.0)
