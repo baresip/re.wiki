@@ -21,7 +21,7 @@
   - libre
   - baresip
 - [ ] Publish draft Releases (follow the same order)
-  - Maybe `Auto-generate Release notes` is needed to update (delete last notes first)
+  - Maybe `Generate Release notes` is needed to update (delete last notes first)
 
 ### After Release
 - [ ] Bump main branch versions with PRE Release identifier `-dev`
