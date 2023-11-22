@@ -2,7 +2,7 @@
 - [ ] Update `CHANGELOG.md`
   - Click `Draft a new release` on Release page
   - Fill a new release tag version and title (like v2.4.0)
-  - Press `Auto-generate Release notes` 
+  - Press `Generate release notes` 
   - **Save as draft** (don't publish yet)
   - Copy release notes to `CHANGELOG.md`
 - [ ] Update `debian/changelog`
