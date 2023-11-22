@@ -11,9 +11,9 @@
   - `include/baresip.h`
   - `mk/Doxyfile`
 - [ ] Check ABI compatibility
-  - `CMakefile` (Bump PROJECT_SOVERSION)
+  - `CMakeLists.txt` (Bump PROJECT_SOVERSION)
 - [ ] Comment out PRE Release identifier `-dev`
-  - `CMakefile`
+  - `CMakeLists.txt`
 - [ ] All tests green? [re, baresip]
 
 ### Release
@@ -25,7 +25,7 @@
 
 ### After Release
 - [ ] Bump main branch versions with PRE Release identifier `-dev`
-  - `CMakefile`
+  - `CMakeLists.txt`
   - `include/baresip.h` (baresip only)
 
 
