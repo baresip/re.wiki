@@ -7,7 +7,7 @@
   - Copy release notes to `CHANGELOG.md`
 - [ ] Update `debian/changelog`
 - [ ] Check/Inc version numbers
-  - `CMakefile`
+  - `CMakeLists.txt`
   - `include/baresip.h`
   - `mk/Doxyfile`
 - [ ] Check ABI compatibility
