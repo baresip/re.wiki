@@ -34,7 +34,7 @@
 
 - ~v3.6.0 18. Oct (@alfredh)~
 - ~v3.7.0 22. Nov (@cspiel)~
-- v3.8.0 27. Dec (@sreimers)
+- ~v3.8.0 27. Dec (@sreimers)~
 - v3.9.0 31. Jan (@alfredh)
-- v3.10.0 7. Mar (@cspiel)
-
+- v3.10.0 6. Mar (@cspiel)
+- v3.11.0 10. Apr (@sreimers)
