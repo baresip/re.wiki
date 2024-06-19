@@ -27,10 +27,11 @@
 - [ ] Bump main branch versions with PRE Release identifier `-dev`
   - `CMakeLists.txt`
   - `include/baresip.h` (baresip only)
+- [ ] Update Release schedule below
 
 
 ### Release schedule
 
-- ~v3.12.0 15. May (@alfredh)~
-- v3.13.0 19. Jun (@cspiel1)
+- ~v3.13.0 19. Jun (@cspiel1)~
 - v3.14.0 24. Jul (@sreimers)
+- v3.15.0 28. Aug (@alfredh)
