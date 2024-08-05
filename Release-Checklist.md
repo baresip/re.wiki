@@ -33,5 +33,6 @@
 ### Release schedule
 
 - ~v3.13.0 19. Jun (@cspiel1)~
-- v3.14.0 24. Jul (@sreimers)
+- ~v3.14.0 24. Jul (@sreimers)~
 - v3.15.0 28. Aug (@alfredh)
+- v3.16.0 2. Oct (@cspiel1)
