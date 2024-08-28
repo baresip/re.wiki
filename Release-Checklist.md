@@ -1,7 +1,7 @@
 ### Create/Prepare PRs for new Release (re/baresip)
 - [ ] Update `CHANGELOG.md`
   - Click `Draft a new release` on Release page
-  - Fill a new release tag version and title (like v2.4.0)
+  - Fill a new release tag version and title (like v3.15.0)
   - Press `Generate release notes` 
   - **Save as draft** (don't publish yet)
   - Copy release notes to `CHANGELOG.md`
@@ -34,5 +34,5 @@
 
 - ~v3.13.0 19. Jun (@cspiel1)~
 - ~v3.14.0 24. Jul (@sreimers)~
-- v3.15.0 28. Aug (@alfredh)
+- ~v3.15.0 28. Aug (@alfredh)~
 - v3.16.0 2. Oct (@cspiel1)
