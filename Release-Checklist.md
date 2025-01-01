@@ -5,7 +5,6 @@
   - Press `Generate release notes` 
   - **Save as draft** (don't publish yet)
   - Copy release notes to `CHANGELOG.md`
-- [ ] Update `debian/changelog`
 - [ ] Check/Inc version numbers
   - `CMakeLists.txt`
   - `include/baresip.h`
