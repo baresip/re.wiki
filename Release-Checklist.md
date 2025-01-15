@@ -1,6 +1,8 @@
 ### Create/Prepare PRs for new Release (re/baresip)
 - [ ] Update `CHANGELOG.md`
   - Click `Draft a new release` on Release page
+    - https://github.com/baresip/re/releases
+    - https://github.com/baresip/baresip/releases
   - Fill a new release tag version and title (like v3.15.0)
   - Press `Generate release notes` 
   - **Save as draft** (don't publish yet)
