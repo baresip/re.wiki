@@ -2,7 +2,7 @@
 - [ ] Check if there are any issues which are blocking the release, set or update milestone if possible
   - [ ] https://github.com/baresip/re/issues
   - [ ] https://github.com/baresip/baresip/issues
-- [ ] Check also if there are any pull requests which fix major issues and have low risk, set/update milestone
+- [ ] Check if there are any pull requests which fix major issues and have low risk, set/update milestone
   - [ ] https://github.com/baresip/re/pulls
   - [ ] https://github.com/baresip/baresip/pulls
 
