@@ -1,5 +1,5 @@
 ### Check pending issues and pull requests
-Check if there are any issues which are blocking the release! Check also if there are any pull requests which fix major issues and have low risk!
+Check if there are any issues which are blocking the release! Check also if there are any pull requests which fix major issues and have low risk! Possibly set or update milestone!
 - [ ] https://github.com/baresip/re/issues
 - [ ] https://github.com/baresip/re/pulls
 - [ ] https://github.com/baresip/baresip/issues
