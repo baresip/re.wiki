@@ -1,3 +1,10 @@
+### Check pending issues and pull requests
+Check if there are any issues which are blocking the release! Check also if there are any pull requests which fix major issues and have low risk!
+- [ ] https://github.com/baresip/re/issues
+- [ ] https://github.com/baresip/re/pulls
+- [ ] https://github.com/baresip/baresip/issues
+- [ ] https://github.com/baresip/baresip/pulls
+
 ### Create/Prepare PRs for new Release (re/baresip)
 - [ ] Update `CHANGELOG.md`
   - Click `Draft a new release` on Release page
