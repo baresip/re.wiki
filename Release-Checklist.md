@@ -1,10 +1,10 @@
 ### Check pending issues and pull requests
 - [ ] Check if there are any issues which are blocking the release, set or update milestone if possible
-  - [ ] https://github.com/baresip/re/issues
-  - [ ] https://github.com/baresip/baresip/issues
+  - https://github.com/baresip/re/issues
+  - https://github.com/baresip/baresip/issues
 - [ ] Check if there are any pull requests which fix major issues and have low risk, set/update milestone
-  - [ ] https://github.com/baresip/re/pulls
-  - [ ] https://github.com/baresip/baresip/pulls
+  - https://github.com/baresip/re/pulls
+  - https://github.com/baresip/baresip/pulls
 
 ### Create/Prepare PRs for new Release (re/baresip)
 - [ ] Update `CHANGELOG.md`
