@@ -48,3 +48,4 @@
 - ~~v3.23.0  4. Jun (@sreimers)~~
 - v3.24.0  9. Jul (@alfredh)
 - v3.25.0 13. Aug (@cspiel1)
+- v3.26.0 17. Sep (@sreimers)
