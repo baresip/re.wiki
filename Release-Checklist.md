@@ -46,4 +46,4 @@
 - ~~v3.23.0  4. Jun (@sreimers)~~
 - ~~v3.24.0  9. Jul (@alfredh)~~
 - v4.0.0 6. Aug (@cspiel1)
-- v4.0.1 10. Sep (@sreimers)
+- v4.1.0 10. Sep (@sreimers)
