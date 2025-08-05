@@ -42,10 +42,8 @@
 
 ### Release schedule
 
-- ~~v3.20.0 19. Feb (@sreimers)~~
-- ~~v3.21.0 26. Mar (@alfredh)~~
 - ~~v3.22.0 30. Apr (@cspiel1)~~
 - ~~v3.23.0  4. Jun (@sreimers)~~
 - ~~v3.24.0  9. Jul (@alfredh)~~
-- v3.25.0 13. Aug (@cspiel1)
-- v3.26.0 17. Sep (@sreimers)
+- v4.0.0 6. Aug (@cspiel1)
+- v4.0.1 10. Sep (@sreimers)
