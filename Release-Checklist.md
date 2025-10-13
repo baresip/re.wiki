@@ -41,7 +41,6 @@
   - `CMakeLists.txt`
   - `include/baresip.h` (baresip only)
 - [ ] Update Release schedule below
-- [ ] Optional step: Bump VCPKG version: https://github.com/microsoft/vcpkg/pull/43907
 
 
 ### Release schedule
