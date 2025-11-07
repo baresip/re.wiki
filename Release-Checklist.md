@@ -45,6 +45,7 @@
 
 ### Release schedule
 
-- v4.2.0 15. Oct (@alfredh)
+- ~v4.2.0 15. Oct (@alfredh)~
 - v4.3.0 19. Nov (@cspiel1)
 - v4.4.0 24. Dec (@sreimers)
+- v4.5.0 28. Dec (@alfredh)
