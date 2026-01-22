@@ -46,6 +46,6 @@
 ### Release schedule
 
 - ~v4.3.0 19. Nov (@cspiel1)~
-- v4.4.0 24. Dec (@sreimers)
+- ~v4.4.0 24. Dec (@sreimers)~
 - v4.5.0 28. Jan 2026 (@alfredh)
 - v4.6.0  4. Mar 2026 (@cspiel1)
