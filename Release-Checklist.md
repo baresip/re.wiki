@@ -14,7 +14,7 @@
     - https://github.com/baresip/re/releases
     - https://github.com/baresip/baresip/releases
     - https://github.com/baresip/baresip-apps/releases
-  - Fill a new release tag version and title (like v3.15.0)
+  - Fill a new release tag version and title (like v4.7.0)
   - Press `Generate release notes` 
   - **Save as draft** (don't publish yet)
   - Copy release notes to `CHANGELOG.md`
@@ -45,7 +45,8 @@
 
 ### Release schedule
 
-- ~v4.4.0 24. Dec (@sreimers)~
 - ~v4.5.0 28. Jan 2026 (@alfredh)~
-- v4.6.0  4. Mar 2026 (@cspiel1)
+- ~v4.6.0  4. Mar 2026 (@cspiel1)~
 - v4.7.0  8. Apr 2026 (@sreimers)
+- v4.8.0 13. May 2026 (@alfredh)
+- v4.9.0 17. Jun 2026 (@cspiel1)
