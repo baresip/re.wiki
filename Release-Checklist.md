@@ -51,3 +51,6 @@
 - v4.13.0 4. Nov 2026 (@sreimers)
 - v4.14.0 9. Dec 2026 (@alfredh)
 - v4.15.0 13. Jan 2027 (@cspiel1)
+- v4.16.0 17. Feb 2027 (@sreimers)
+- v4.17.0 24. Mar 2027 (@alfredh)
+- v4.18.0 28. Apr 2027 (@cspiel1)
